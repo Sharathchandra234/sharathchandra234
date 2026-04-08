@@ -11,7 +11,7 @@ AI/ML Frameworks: TensorFlow, Keras, Scikit-learn, NumPy, pandas
 
 
 
-Generative AI & Cloud: Certified in Google Cloud (Vertex AI) and Oracle Cloud (AI Foundations Associate). Hands-on experience with Prompt Design and Responsible AI principles for LLM deployment.
+Generative AI & Cloud: Certified in Google Cloud (Vertex AI) . Hands-on experience with Prompt Design and Responsible AI principles for LLM deployment.
 
 
 
@@ -38,13 +38,6 @@ B.Tech (Computer Science and Engineering - AI & ML): Malla Reddy College of Engi
 
 Minor in AI and Data Science: Pursuing from IIT Mandi (Online).
 
-Certifications:
-
-
-Oracle Cloud Infrastructure 2025 AI Foundations Associate.
-
-
-Google Gen AI Virtual Internship (Practical exposure to Generative AI principles and Vertex AI).
 
 
 📫 Connect with Me
